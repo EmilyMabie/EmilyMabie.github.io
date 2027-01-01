@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/favicon-beads.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=7">
+<link rel="stylesheet" href="assets/site.css?v=8">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -56,6 +56,8 @@
   </nav>
 </header>
 
+<main id="main">
+
 <section class="hero">
   <div class="hero-words">
     <h1>I help HR lead the <span class="strung">AI rollout.</span></h1>
@@ -81,8 +83,6 @@
 
 <div class="beads" aria-hidden="true"></div>
 
-<main id="main">
-
 <section id="board" class="board">
   <h2>How much should you trust that AI with the work?</h2>
   <p class="intro">I use two questions, for people and for AI: how capable are they at this task, and how bad is it if the work goes wrong? Try it.</p>
@@ -95,13 +95,13 @@
   </div>
 
   <div class="loom">
-    <span aria-hidden="true"></span><span class="axis-top">Low risk</span><span class="axis-top">High risk</span>
-    <span class="axis-side">Low capability</span>
-    <button type="button" class="cell" data-cap="low" data-risk="low" data-label="Low capability, low risk"><strong>Train &amp; Support</strong><span>Coach it and check its work.</span></button>
-    <button type="button" class="cell on" data-cap="low" data-risk="high" data-label="Low capability, high risk"><strong>Direct &amp; Guide</strong><span>A person approves every output before it goes out.</span></button>
-    <span class="axis-side">High capability</span>
-    <button type="button" class="cell" data-cap="high" data-risk="low" data-label="High capability, low risk"><strong>Delegate &amp; Empower</strong><span>Set a clear scope and milestones, then spot-check.</span></button>
-    <button type="button" class="cell" data-cap="high" data-risk="high" data-label="High capability, high risk"><strong>Collaborative</strong><span>A person leads the judgment calls. The agent supports.</span></button>
+    <span aria-hidden="true"></span><span class="axis-top" aria-hidden="true">Low risk</span><span class="axis-top" aria-hidden="true">High risk</span>
+    <span class="axis-side" aria-hidden="true">Low capability</span>
+    <button type="button" class="cell" data-cap="low" data-risk="low" aria-label="Train &amp; Support, for low capability and low risk. Coach it and check its work." data-label="Low capability, low risk"><strong>Train &amp; Support</strong><span>Coach it and check its work.</span></button>
+    <button type="button" class="cell on" data-cap="low" data-risk="high" aria-label="Direct &amp; Guide, for low capability and high risk. A person approves every output before it goes out." data-label="Low capability, high risk"><strong>Direct &amp; Guide</strong><span>A person approves every output before it goes out.</span></button>
+    <span class="axis-side" aria-hidden="true">High capability</span>
+    <button type="button" class="cell" data-cap="high" data-risk="low" aria-label="Delegate &amp; Empower, for high capability and low risk. Set a clear scope and milestones, then spot-check." data-label="High capability, low risk"><strong>Delegate &amp; Empower</strong><span>Set a clear scope and milestones, then spot-check.</span></button>
+    <button type="button" class="cell" data-cap="high" data-risk="high" aria-label="Collaborative, for high capability and high risk. A person leads the judgment calls. The agent supports." data-label="High capability, high risk"><strong>Collaborative</strong><span>A person leads the judgment calls. The agent supports.</span></button>
   </div>
 
   <div class="story" aria-live="polite">
@@ -188,6 +188,7 @@
 
 <section id="kit" class="kit">
   <h2>Booking me? Take these.</h2>
+  <p class="sr-only" role="status" id="copy-status"></p>
   <div class="bio">
     <h3>Short bio</h3>
     <p id="bio-short">Emily Mabie is an HR AI transformation leader and AI Innovation Lead at Zapier. A former kindergarten teacher, she helps People teams lead the AI rollout with practical, governed automation they can build themselves.</p>
@@ -226,6 +227,6 @@
   <p class="fine"><a href="https://github.com/EmilyMabie/WeeklyAccomplishments">My monthly work log on GitHub</a> goes back to 2021.</p>
 </footer>
 
-<script src="assets/site.js" defer></script>
+<script src="assets/site.js?v=2" defer></script>
 </body>
 </html>

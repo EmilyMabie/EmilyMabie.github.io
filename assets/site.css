@@ -41,7 +41,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 .hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; padding: clamp(1.25rem, min(5vw, 7svh), 5rem) var(--gutter) clamp(2.5rem, min(7vw, 9svh), 6rem); background: var(--color-cobalt); color: var(--color-felt); }
 .hero a { text-decoration-color: var(--color-marigold); }
-.hero :focus-visible, .top :focus-visible { outline-color: var(--color-marigold); }
+.hero :focus-visible, .top :focus-visible, footer :focus-visible { outline-color: var(--color-marigold); }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (forced-colors: active) { .cell.on, .tasks button[aria-pressed="true"], .why input:checked + span { outline: 4px solid Highlight; outline-offset: -6px; } }
 h1 { font-size: clamp(min(2.75rem, 14vw), min(7vw, 13svh), 6rem); line-height: 1.02; text-wrap: balance; }
 .strung { color: var(--color-marigold); }
 .lede { font-size: clamp(1.15rem, 1.6vw, 1.35rem); max-width: 36rem; margin: 1.5rem 0 2rem; }

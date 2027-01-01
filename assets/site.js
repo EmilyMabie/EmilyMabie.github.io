@@ -43,6 +43,7 @@
   });
 
   // Copy bios
+  const status = document.getElementById("copy-status");
   $$("[data-copy]").forEach((b) =>
     b.addEventListener("click", async () => {
       const label = b.textContent;
@@ -50,11 +51,16 @@
       try {
         await navigator.clipboard.writeText(text.textContent.trim());
         b.textContent = "Copied";
+        status.textContent = "Bio copied to your clipboard.";
       } catch {
         getSelection().selectAllChildren(text);
         b.textContent = "Selected, now copy";
+        status.textContent = "Bio selected. Copy it with your keyboard.";
       }
-      setTimeout(() => (b.textContent = label), 2000);
+      setTimeout(() => {
+        b.textContent = label;
+        status.textContent = "";
+      }, 2000);
     })
   );
 })();
